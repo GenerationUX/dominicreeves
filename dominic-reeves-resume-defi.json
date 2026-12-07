@@ -1,0 +1,138 @@
+{
+  "variant": "web3",
+  "person": {
+    "name": "Dominic Reeves",
+    "location": "London, UK",
+    "availability": "Remote (GMT ±5)",
+    "title": "Principal Product Designer — DeFi & AI-Native Products",
+    "links": {
+      "email": "dom@dominicreeves.com",
+      "website": "https://dominicreeves.com",
+      "linkedin": "https://linkedin.com/in/dominicreeves",
+      "github": "https://github.com/GenerationUX"
+    }
+  },
+  "profile": {
+    "summary": "Product designer and design engineer specialised in DeFi: Curve, Superform, Dopex, Silent Protocol, Makina. Formerly a design director — founded and scaled a £25M+ analytics product and managed 40+ designers and developers — I moved back to the tools deliberately to work hands-on at the protocol frontier. I turn technically dense financial products into systems teams can ship and users can trust, and I work inside the stack: React, Tailwind, Rive, design tokens, production code.",
+    "target_roles": [
+      "Principal Product Designer",
+      "Senior Product Designer (DeFi)",
+      "Founding Product Designer",
+      "Design Engineer"
+    ],
+    "regions": [
+      "UK",
+      "Europe",
+      "US"
+    ],
+    "remote": "GMT ±5 hours from London"
+  },
+  "key_achievements": [
+    "Simplified pool-creation UX and smart-contract workflows for Curve ($2B+ TVL).",
+    "Designed Superform’s cross-chain yield dApp ($200M+ deposits); co-authored ERC-4626 standard resources (erc4626.info).",
+    "Founded and scaled a £25M+ business-critical analytics product at IRI; hired and managed 40+ design and development staff.",
+    "Built GenerationUX, a deterministic art-direction engine (6,000+ design systems), plus Rive motion and data-viz systems for DeFi dashboards."
+  ],
+  "experience": [
+    {
+      "role": "Founder & Principal Product Designer",
+      "organization": "CF62 (GenerationUX) — own studio",
+      "dates": "2024–present",
+      "highlights": [
+        "Built GenerationUX, a deterministic art-direction engine: 6,000+ design systems and a 7,000+ term visual vocabulary producing consistent identity, UI, product, out-of-home and film output from a single locked seed.",
+        "Built Rive-based motion design systems and data-visualization components for DeFi dashboards.",
+        "Published open-source design tokens, theming tools and UI libraries (Radix/shadcn integrations)."
+      ]
+    },
+    {
+      "role": "Principal Product Designer (contract)",
+      "organization": "Makina Finance",
+      "dates": "2025–2026",
+      "highlights": [
+        "Designed brand and product direction from v1.1 onward.",
+        "Delivered the product design system end to end: Figma libraries and plugins, AI-assisted asset libraries (Variant, Flora, Midjourney), Tailwind style systems, and Python automation."
+      ]
+    },
+    {
+      "role": "Principal Product Designer (contract)",
+      "organization": "StripChain / Silent Protocol",
+      "dates": "2024–2025",
+      "highlights": [
+        "Led UX/UI for DEX, SDK and wallet design in a stealth zk/privacy protocol.",
+        "Created Rive components and WebGL shader prototypes for token interactions and data visualization.",
+        "Shipped an end-to-end design system used across protocol apps and marketing."
+      ]
+    },
+    {
+      "role": "Principal Product Designer",
+      "organization": "Superform.xyz",
+      "dates": "2022–2024",
+      "highlights": [
+        "Designed a cross-chain yield dApp holding $200M+ in deposits.",
+        "Co-authored ERC-4626 standard resources (erc4626.info), driving ecosystem adoption.",
+        "Delivered UX for vault creation, deposits and yield tracking."
+      ]
+    },
+    {
+      "role": "Lead Product Designer (contract)",
+      "organization": "XTK Token Terminal",
+      "dates": "2023",
+      "highlights": [
+        "Produced and deployed 260K+ NFTs end to end: art generation, smart-contract deployment, Remix configuration, IPFS hosting.",
+        "Designed token-terminal analytics and community-engagement workflows bridging NFT minting, DeFi analytics and user dashboards."
+      ]
+    },
+    {
+      "role": "Lead Product Designer (contract)",
+      "organization": "Dopex",
+      "dates": "2022",
+      "highlights": [
+        "Designed options-chain and structured-product dApps (trading, yield).",
+        "Improved flows for liquidity provision, vault deposits and payoff visualization."
+      ]
+    },
+    {
+      "role": "Lead Product Designer (contract)",
+      "organization": "Curve",
+      "dates": "2019–2020",
+      "highlights": [
+        "Simplified pool-creation UX and smart-contract workflows for Curve ($2B+ TVL).",
+        "Optimized data layouts and navigation to improve trader efficiency."
+      ]
+    },
+    {
+      "role": "Design Director",
+      "organization": "IRI Worldwide / Aimia",
+      "dates": "2014–2022",
+      "highlights": [
+        "Directed design of the analytics platform serving major CPG clients.",
+        "Founded and scaled a £25M+ business-critical analytics product.",
+        "Built AI/ML insight dashboards; scaled the design system and UI library.",
+        "Hired and managed 40+ design and development staff."
+      ]
+    },
+    {
+      "role": "Design Director",
+      "organization": "Agency roles (Clixo, Docomo Digital, Amplify, Bake)",
+      "dates": "2003–2014",
+      "highlights": [
+        "Design and commercial delivery for global brands including the BBC, Bank of England, Nintendo, Sony, Honda, McDonald’s, Motorola and Vodafone.",
+        "Shipped multiple top-ranking App Store releases (Metro #1, British Military Fitness #3)."
+      ]
+    }
+  ],
+  "skills": [
+    "Product strategy",
+    "UX architecture",
+    "Interaction design",
+    "Design systems & tokens",
+    "Component libraries",
+    "DeFi/crypto UX (DEX flows, wallet UX, vaults, ERC-4626)",
+    "Data visualization",
+    "Motion systems (Rive, WebGL)",
+    "Frontend implementation (React, Next.js, Tailwind, Radix, shadcn/ui)",
+    "AI-assisted design (Claude, Codex, Cursor, Midjourney, Remotion)",
+    "Python automation",
+    "Cross-functional leadership"
+  ]
+}

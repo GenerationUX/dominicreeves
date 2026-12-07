@@ -1,0 +1,92 @@
+{
+  "variant": "creative-tech",
+  "person": {
+    "name": "Dominic Reeves",
+    "location": "London, UK",
+    "availability": "Remote (GMT ±5)",
+    "title": "Creative Technologist — AI Art Direction & Production Systems",
+    "links": {
+      "email": "dom@dominicreeves.com",
+      "website": "https://dominicreeves.com",
+      "linkedin": "https://linkedin.com/in/dominicreeves",
+      "github": "https://github.com/GenerationUX"
+    }
+  },
+  "profile": {
+    "summary": "Creative technologist and former design director. I build production systems that put AI under art direction: GenerationUX, my deterministic art-direction engine, locks a product or packshot and rebuilds it into new on-brand worlds — identity, UI, out-of-home, film — at campaign volume with repeatable consistency. Behind it: two decades of brand and product work (BBC, Bank of England, Nintendo, Sony), a £25M+ analytics product founded and scaled at IRI, and seven years designing complex fintech products. The pipeline is code, not prompts.",
+    "target_roles": [
+      "Creative Technologist",
+      "AI Creative Director",
+      "Head of AI Production",
+      "Design Engineer (creative tooling)"
+    ],
+    "regions": [
+      "UK",
+      "Europe",
+      "US"
+    ],
+    "remote": "GMT ±5 hours from London"
+  },
+  "key_achievements": [
+    "Built GenerationUX: deterministic art-direction engine — 6,000+ design systems, 7,000+ term visual vocabulary — same seed, same world, every time, across identity, UI, out-of-home and film.",
+    "Founded and scaled a £25M+ business-critical analytics product at IRI; hired and managed 40+ design and development staff.",
+    "Multiple top-ranking App Store releases (Metro #1, British Military Fitness #3) and international campaign work (Motorola MotoRokrStar).",
+    "Published open-source design tokens, theming tools and UI libraries."
+  ],
+  "experience": [
+    {
+      "role": "Founder & Creative Technologist",
+      "organization": "CF62 (GenerationUX) — own studio",
+      "dates": "2024–present",
+      "highlights": [
+        "Built GenerationUX, a deterministic art-direction engine: 6,000+ design systems and a 7,000+ term visual vocabulary. Locks a product and regenerates it into unlimited on-brand worlds with full consistency — the same world across identity, UI, product, out-of-home and film.",
+        "Production pipeline built in code: agentic orchestration (Claude, Codex, Cursor), generative imagery (Midjourney, Flora, Variant), motion in Rive and Remotion, Python automation end to end.",
+        "Built Rive-based motion design systems and data-visualization components for financial dashboards.",
+        "Published open-source design tokens, theming tools and UI libraries (Radix/shadcn integrations)."
+      ]
+    },
+    {
+      "role": "Principal / Lead Product Designer (contract)",
+      "organization": "Fintech & DeFi products (Curve, Superform, Dopex, Silent Protocol, Makina)",
+      "dates": "2019–2026",
+      "highlights": [
+        "Design systems and product UX for technically dense financial products, from trading interfaces to cross-chain yield platforms.",
+        "Shipped end-to-end design systems used across product apps and marketing; motion and data-visualization systems in Rive and WebGL.",
+        "Co-authored ERC-4626 standard design resources adopted across the ecosystem."
+      ]
+    },
+    {
+      "role": "Design Director",
+      "organization": "IRI Worldwide / Aimia",
+      "dates": "2014–2022",
+      "highlights": [
+        "Directed design of the analytics platform serving major CPG clients.",
+        "Founded and scaled a £25M+ business-critical analytics product.",
+        "Built AI/ML insight dashboards; scaled the design system and UI library.",
+        "Hired and managed 40+ design and development staff."
+      ]
+    },
+    {
+      "role": "Design Director",
+      "organization": "Agency roles (Clixo, Docomo Digital, Amplify, Bake)",
+      "dates": "2003–2014",
+      "highlights": [
+        "Design and campaign delivery for global brands including the BBC, Bank of England, Nintendo, Sony, Honda, Heinz, McDonald’s, Motorola and Vodafone.",
+        "Created the international MotoRokrStar contest for Motorola; shipped App Store #1 (Metro) and #3 (British Military Fitness) releases."
+      ]
+    }
+  ],
+  "skills": [
+    "AI art direction",
+    "Deterministic generative systems",
+    "Agentic pipelines (Claude, Codex, Cursor, Cline)",
+    "Generative imagery (Midjourney, Flora, Variant)",
+    "Motion (Rive, Remotion, WebGL)",
+    "Design systems & tokens",
+    "Frontend (React, Next.js, Tailwind, Radix, shadcn/ui)",
+    "Python automation",
+    "Brand & campaign design",
+    "Data visualization",
+    "Design leadership"
+  ]
+}
