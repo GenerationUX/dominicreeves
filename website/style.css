@@ -181,3 +181,11 @@ html[data-world] body::after{transition:opacity .8s ease}
 .cform textarea{min-height:170px;resize:vertical}
 .cform button{justify-self:start;cursor:pointer}
 .cform-note{font-size:.82rem;color:var(--muted);max-width:52ch}
+
+/* ---- Morph hygiene: the snapshot box hugs the artwork, never a letterboxed plate ---- */
+.exhibit-image img{width:auto;height:auto;max-width:100%;max-height:100%}
+.gallery img[class*="vt-"]{width:auto;height:auto;max-width:100%;max-height:850px;margin:0 auto;background:transparent;object-fit:unset}
+@media(prefers-reduced-motion:no-preference){
+::view-transition-group(*){animation-duration:.45s;animation-timing-function:cubic-bezier(.33,1,.68,1)}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
+}
