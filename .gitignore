@@ -1,2 +1,11 @@
-portfolio/
-*.zip
+# Ignore everything in the repo root...
+/*
+
+# ...except these
+!/.gitignore
+!/Dominic_Reeves_Selected_Work_2026_Final_Sharing.pdf
+!/Dominic_Reeves_Selected_Work_2026_Final.pdf
+!/Dominic_Reeves-Creative_Technologist.pdf
+!/Dominic_Reeves-Product_Designer_DeFi.pdf
+!/dominic-reeves-resume-creative-tech.json
+!/dominic-reeves-resume-defi.json

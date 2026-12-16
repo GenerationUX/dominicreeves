@@ -13,7 +13,7 @@
     }
   },
   "profile": {
-    "summary": "Product designer and design engineer specialised in DeFi: Curve, Superform, Dopex, Silent Protocol, Makina. Formerly a design director — founded and scaled a £25M+ analytics product and managed 40+ designers and developers — I moved back to the tools deliberately to work hands-on at the protocol frontier. I turn technically dense financial products into systems teams can ship and users can trust, and I work inside the stack: React, Tailwind, Rive, design tokens, production code.",
+    "summary": "Principal product designer and design engineer specialising in financial infrastructure and enterprise intelligence. Owned the front-end design and architecture of Superform V1, and led product design across Curve, Dopex, Silent Protocol and Makina. Former design director of a £25M+ greenfield analytics build. Hands-on across React, Tailwind, Rive, data visualisation and design systems.",
     "target_roles": [
       "Principal Product Designer",
       "Senior Product Designer (DeFi)",
@@ -28,10 +28,10 @@
     "remote": "GMT ±5 hours from London"
   },
   "key_achievements": [
-    "Simplified pool-creation UX and smart-contract workflows for Curve ($2B+ TVL).",
-    "Designed Superform’s cross-chain yield dApp ($200M+ deposits); co-authored ERC-4626 standard resources (erc4626.info).",
-    "Founded and scaled a £25M+ business-critical analytics product at IRI; hired and managed 40+ design and development staff.",
-    "Built GenerationUX, a deterministic art-direction engine (6,000+ design systems), plus Rive motion and data-viz systems for DeFi dashboards."
+    "Owned front-end design and architecture for Superform V1, which attracted $200M+ in deposits.",
+    "Simplified Curve pool creation and smart-contract workflows.",
+    "Directed design on a £25M+ greenfield analytics build; led 40+ direct reports over approximately 36 months.",
+    "Generated 260,000+ NFT assets and deployed them to IPFS."
   ],
   "experience": [
     {
@@ -39,9 +39,9 @@
       "organization": "CF62 (GenerationUX) — own studio",
       "dates": "2024–present",
       "highlights": [
-        "Built GenerationUX, a deterministic art-direction engine: 6,000+ design systems and a 7,000+ term visual vocabulary producing consistent identity, UI, product, out-of-home and film output from a single locked seed.",
-        "Built Rive-based motion design systems and data-visualization components for DeFi dashboards.",
-        "Published open-source design tokens, theming tools and UI libraries (Radix/shadcn integrations)."
+        "Built GenerationUX, a computational art-direction engine with 6,000+ granular visual-language specifications and a growing vocabulary of 7,000+ terms.",
+        "Developed code-driven production workflows using Claude, Codex, Cursor, Midjourney, Flora, Variant, Rive, Remotion and Python.",
+        "Built Rive motion and data-visualisation components; published open-source tokens, theming tools and UI libraries."
       ]
     },
     {
@@ -68,9 +68,9 @@
       "organization": "Superform.xyz",
       "dates": "2022–2024",
       "highlights": [
-        "Designed a cross-chain yield dApp holding $200M+ in deposits.",
-        "Co-authored ERC-4626 standard resources (erc4626.info), driving ecosystem adoption.",
-        "Delivered UX for vault creation, deposits and yield tracking."
+        "Owned front-end product architecture and UX for Superform V1, which attracted $200M+ in deposits.",
+        "Designed vault creation, deposits and yield tracking for the cross-chain yield dApp.",
+        "Contributed to documentation and design resources for ERC-4626 (erc4626.info)."
       ]
     },
     {
@@ -78,8 +78,8 @@
       "organization": "XTK Token Terminal",
       "dates": "2023",
       "highlights": [
-        "Produced and deployed 260K+ NFTs end to end: art generation, smart-contract deployment, Remix configuration, IPFS hosting.",
-        "Designed token-terminal analytics and community-engagement workflows bridging NFT minting, DeFi analytics and user dashboards."
+        "Generated 260,000+ NFT assets and deployed them to IPFS.",
+        "Designed token-terminal analytics and community-engagement workflows."
       ]
     },
     {
@@ -87,8 +87,8 @@
       "organization": "Dopex",
       "dates": "2022",
       "highlights": [
-        "Designed options-chain and structured-product dApps (trading, yield).",
-        "Improved flows for liquidity provision, vault deposits and payoff visualization."
+        "Designed options-chain and structured-product dApps, including trading and yield workflows.",
+        "Refined liquidity provision, vault deposits and payoff visualisation."
       ]
     },
     {
@@ -96,8 +96,8 @@
       "organization": "Curve",
       "dates": "2019–2020",
       "highlights": [
-        "Simplified pool-creation UX and smart-contract workflows for Curve ($2B+ TVL).",
-        "Optimized data layouts and navigation to improve trader efficiency."
+        "Simplified pool-creation UX and smart-contract workflows for the Ethereum liquidity protocol.",
+        "Refined data layouts and navigation for trading workflows."
       ]
     },
     {
@@ -105,10 +105,9 @@
       "organization": "IRI Worldwide / Aimia",
       "dates": "2014–2022",
       "highlights": [
-        "Directed design of the analytics platform serving major CPG clients.",
-        "Founded and scaled a £25M+ business-critical analytics product.",
-        "Built AI/ML insight dashboards; scaled the design system and UI library.",
-        "Hired and managed 40+ design and development staff."
+        "Directed a greenfield enterprise analytics platform for major CPG clients, with a £25M+ total development budget.",
+        "Built and led multidisciplinary design and engineering teams; 40+ direct reports across successive multidisciplinary teams over approximately 36 months.",
+        "Developed AI/ML insight dashboards and scaled the design system and UI library."
       ]
     },
     {
@@ -116,8 +115,8 @@
       "organization": "Agency roles (Clixo, Docomo Digital, Amplify, Bake)",
       "dates": "2003–2014",
       "highlights": [
-        "Design and commercial delivery for global brands including the BBC, Bank of England, Nintendo, Sony, Honda, McDonald’s, Motorola and Vodafone.",
-        "Shipped multiple top-ranking App Store releases (Metro #1, British Military Fitness #3)."
+        "Directed design and campaign work for BBC, Bank of England, Nintendo, Sony, Honda, Heinz, McDonald’s, Motorola and Vodafone.",
+        "Created Motorola’s international MotoRokrStar contest; delivered Metro (#1) and British Military Fitness (#3) App Store releases, circa 2010."
       ]
     }
   ],
@@ -134,5 +133,12 @@
     "AI-assisted design (Claude, Codex, Cursor, Midjourney, Remotion)",
     "Python automation",
     "Cross-functional leadership"
-  ]
+  ],
+  "claim_notes": {
+    "metrics": "Product and programme scale, not causal attribution to design. IRI figure is total greenfield build budget; direct reports accumulated over approximately 36 months.",
+    "generationux": "Counts are user-reported corpus and vocabulary sizes. Not a claim of pixel-identical model output or 6,000 conventional component libraries.",
+    "app_store": "Approximate 2010 rankings; category and market unconfirmed.",
+    "curve": "Historical TVL omitted: period unverified.",
+    "erc4626": "Documentation contribution only."
+  }
 }

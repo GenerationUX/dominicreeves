@@ -13,7 +13,7 @@
     }
   },
   "profile": {
-    "summary": "Creative technologist and former design director. I build production systems that put AI under art direction: GenerationUX, my deterministic art-direction engine, locks a product or packshot and rebuilds it into new on-brand worlds — identity, UI, out-of-home, film — at campaign volume with repeatable consistency. Behind it: two decades of brand and product work (BBC, Bank of England, Nintendo, Sony), a £25M+ analytics product founded and scaled at IRI, and seven years designing complex fintech products. The pipeline is code, not prompts.",
+    "summary": "Creative technologist and former design director building computational art-direction and production systems. Founder of GenerationUX, an extensible corpus of 6,000+ visual-language specifications and 7,000+ vocabulary terms. Combines code-driven creative production with hands-on financial product design, enterprise analytics and international brand campaigns.",
     "target_roles": [
       "Creative Technologist",
       "AI Creative Director",
@@ -28,10 +28,10 @@
     "remote": "GMT ±5 hours from London"
   },
   "key_achievements": [
-    "Built GenerationUX: deterministic art-direction engine — 6,000+ design systems, 7,000+ term visual vocabulary — same seed, same world, every time, across identity, UI, out-of-home and film.",
-    "Founded and scaled a £25M+ business-critical analytics product at IRI; hired and managed 40+ design and development staff.",
-    "Multiple top-ranking App Store releases (Metro #1, British Military Fitness #3) and international campaign work (Motorola MotoRokrStar).",
-    "Published open-source design tokens, theming tools and UI libraries."
+    "Built GenerationUX: 6,000+ detailed visual-language specifications and 7,000+ vocabulary terms for systematic art direction.",
+    "Directed design on a £25M+ greenfield enterprise analytics build; led 40+ direct reports over approximately 36 months.",
+    "Generated and deployed 260,000+ NFT assets to IPFS.",
+    "Delivered international campaigns and top-ranking App Store releases (circa 2010)."
   ],
   "experience": [
     {
@@ -39,10 +39,9 @@
       "organization": "CF62 (GenerationUX) — own studio",
       "dates": "2024–present",
       "highlights": [
-        "Built GenerationUX, a deterministic art-direction engine: 6,000+ design systems and a 7,000+ term visual vocabulary. Locks a product and regenerates it into unlimited on-brand worlds with full consistency — the same world across identity, UI, product, out-of-home and film.",
-        "Production pipeline built in code: agentic orchestration (Claude, Codex, Cursor), generative imagery (Midjourney, Flora, Variant), motion in Rive and Remotion, Python automation end to end.",
-        "Built Rive-based motion design systems and data-visualization components for financial dashboards.",
-        "Published open-source design tokens, theming tools and UI libraries (Radix/shadcn integrations)."
+        "Built GenerationUX, a computational art-direction engine with 6,000+ granular visual-language specifications and a growing vocabulary of 7,000+ terms.",
+        "Developed code-driven production workflows using Claude, Codex, Cursor, Midjourney, Flora, Variant, Rive, Remotion and Python.",
+        "Built Rive motion and data-visualisation components; published open-source tokens, theming tools and UI libraries."
       ]
     },
     {
@@ -50,9 +49,9 @@
       "organization": "Fintech & DeFi products (Curve, Superform, Dopex, Silent Protocol, Makina)",
       "dates": "2019–2026",
       "highlights": [
-        "Design systems and product UX for technically dense financial products, from trading interfaces to cross-chain yield platforms.",
-        "Shipped end-to-end design systems used across product apps and marketing; motion and data-visualization systems in Rive and WebGL.",
-        "Co-authored ERC-4626 standard design resources adopted across the ecosystem."
+        "Owned front-end design and architecture for Superform V1 ($200M+ deposits); led design engagements across Curve, Dopex, Silent Protocol and Makina.",
+        "Delivered product design systems, motion and visualisation in Rive and WebGL; contributed to ERC-4626 documentation resources.",
+        "Generated 260,000+ NFT assets and deployed them to IPFS for XTK Token Terminal."
       ]
     },
     {
@@ -60,10 +59,9 @@
       "organization": "IRI Worldwide / Aimia",
       "dates": "2014–2022",
       "highlights": [
-        "Directed design of the analytics platform serving major CPG clients.",
-        "Founded and scaled a £25M+ business-critical analytics product.",
-        "Built AI/ML insight dashboards; scaled the design system and UI library.",
-        "Hired and managed 40+ design and development staff."
+        "Directed a greenfield enterprise analytics platform for major CPG clients, with a £25M+ total development budget.",
+        "Built and led multidisciplinary design and engineering teams; 40+ direct reports across successive multidisciplinary teams over approximately 36 months.",
+        "Developed AI/ML insight dashboards and scaled the design system and UI library."
       ]
     },
     {
@@ -71,14 +69,14 @@
       "organization": "Agency roles (Clixo, Docomo Digital, Amplify, Bake)",
       "dates": "2003–2014",
       "highlights": [
-        "Design and campaign delivery for global brands including the BBC, Bank of England, Nintendo, Sony, Honda, Heinz, McDonald’s, Motorola and Vodafone.",
-        "Created the international MotoRokrStar contest for Motorola; shipped App Store #1 (Metro) and #3 (British Military Fitness) releases."
+        "Directed design and campaign work for BBC, Bank of England, Nintendo, Sony, Honda, Heinz, McDonald’s, Motorola and Vodafone.",
+        "Created Motorola’s international MotoRokrStar contest; delivered Metro (#1) and British Military Fitness (#3) App Store releases, circa 2010."
       ]
     }
   ],
   "skills": [
     "AI art direction",
-    "Deterministic generative systems",
+    "Computational art-direction systems",
     "Agentic pipelines (Claude, Codex, Cursor, Cline)",
     "Generative imagery (Midjourney, Flora, Variant)",
     "Motion (Rive, Remotion, WebGL)",
@@ -88,5 +86,12 @@
     "Brand & campaign design",
     "Data visualization",
     "Design leadership"
-  ]
+  ],
+  "claim_notes": {
+    "metrics": "Product and programme scale, not causal attribution to design. IRI figure is total greenfield build budget; direct reports accumulated over approximately 36 months.",
+    "generationux": "Counts are user-reported corpus and vocabulary sizes. Not a claim of pixel-identical model output or 6,000 conventional component libraries.",
+    "app_store": "Approximate 2010 rankings; category and market unconfirmed.",
+    "curve": "Historical TVL omitted: period unverified.",
+    "erc4626": "Documentation contribution only."
+  }
 }
