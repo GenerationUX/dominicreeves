@@ -9,3 +9,12 @@
 !/Dominic_Reeves-Product_Designer_DeFi.pdf
 !/dominic-reeves-resume-creative-tech.json
 !/dominic-reeves-resume-defi.json
+
+# Website source and Railway deploy files
+!/website
+!/Dockerfile
+!/Caddyfile
+!/railway.toml
+
+# Finder metadata, anywhere
+.DS_Store

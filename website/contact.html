@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Contact Dominic Reeves — product design and creative technology."><meta name="theme-color" content="#131f29"><title>Contact · Dominic Reeves</title><link href="/assets/favicon.svg" rel="icon" type="image/svg+xml"><link href="/style.css" rel="stylesheet"></head>
+<body>
+<header class="mast"><a class="wordmark" href="/">DR<span> / </span><span class="wordname">Dominic Reeves</span></a><nav aria-label="Main navigation"><a href="/#collections">Work</a><a href="/#laboratory">Lab</a><a href="/#about">About</a><a href="/agent.html">Agent</a></nav><a class="contact" href="contact.html" aria-current="page">Get in touch <span aria-hidden="true">↗</span></a></header>
+<main class="agent">
+<span class="micro">CONTACT</span>
+<h1>Start a <em style="font-family:Fraunces,Georgia,serif;font-style:italic;color:var(--accent)">conversation.</em></h1>
+<p class="lede" style="max-width:46ch">Contract and permanent roles, collaborations, or questions about the work. London, remote GMT ±5.</p>
+<form class="cform" id="cform">
+<label><span class="micro">YOUR NAME</span><input autocomplete="name" name="name" required type="text"></label>
+<label><span class="micro">YOUR EMAIL</span><input autocomplete="email" name="email" required type="email"></label>
+<label><span class="micro">MESSAGE</span><textarea name="message" required></textarea></label>
+<button class="primary" type="submit">Open draft in your mail app <span aria-hidden="true">↗</span></button>
+<p class="cform-note">Sending opens a pre-filled draft in your own mail client — nothing is transmitted from this page, and nothing is stored.</p>
+</form>
+<noscript><p class="cform-note">This form needs JavaScript. Without it, reach me at dom [at] dominicreeves [dot] com.</p></noscript>
+</main>
+<script>
+(function(){var f=document.getElementById('cform');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();
+var d=new FormData(f),a=['dom','dominicreeves.com'].join('@');
+var s=encodeURIComponent('Via dominicreeves.com — '+d.get('name'));
+var b=encodeURIComponent(d.get('message')+'\n\n— '+d.get('name')+' <'+d.get('email')+'>');
+window.location.href='mailto:'+a+'?subject='+s+'&body='+b;});}());
+</script>
+</body></html>

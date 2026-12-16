@@ -1,0 +1,7 @@
+# dominicreeves.com — static site served by Caddy (see Dockerfile)
+[build]
+builder = "dockerfile"
+
+[deploy]
+healthcheckPath = "/"
+restartPolicyType = "on_failure"

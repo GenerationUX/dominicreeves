@@ -1,0 +1,97 @@
+{
+  "variant": "creative-tech",
+  "person": {
+    "name": "Dominic Reeves",
+    "location": "London, UK",
+    "availability": "Remote (GMT ±5)",
+    "title": "Creative Technologist — AI Art Direction & Production Systems",
+    "links": {
+      "email": "https://dominicreeves.com/contact.html",
+      "website": "https://dominicreeves.com",
+      "linkedin": "https://linkedin.com/in/dominicreeves",
+      "github": "https://github.com/GenerationUX"
+    }
+  },
+  "profile": {
+    "summary": "Creative technologist and former design director building computational art-direction and production systems. Founder of GenerationUX, an extensible corpus of 6,000+ visual-language specifications and 7,000+ vocabulary terms. Combines code-driven creative production with hands-on financial product design, enterprise analytics and international brand campaigns.",
+    "target_roles": [
+      "Creative Technologist",
+      "AI Creative Director",
+      "Head of AI Production",
+      "Design Engineer (creative tooling)"
+    ],
+    "regions": [
+      "UK",
+      "Europe",
+      "US"
+    ],
+    "remote": "GMT ±5 hours from London"
+  },
+  "key_achievements": [
+    "Built GenerationUX: 6,000+ detailed visual-language specifications and 7,000+ vocabulary terms for systematic art direction.",
+    "Directed design on a £25M+ greenfield enterprise analytics build; led 40+ direct reports over approximately 36 months.",
+    "Generated and deployed 260,000+ NFT assets to IPFS.",
+    "Delivered international campaigns and top-ranking App Store releases (circa 2010)."
+  ],
+  "experience": [
+    {
+      "role": "Founder & Creative Technologist",
+      "organization": "CF62 (GenerationUX) — own studio",
+      "dates": "2024–present",
+      "highlights": [
+        "Built GenerationUX, a computational art-direction engine with 6,000+ granular visual-language specifications and a growing vocabulary of 7,000+ terms.",
+        "Developed code-driven production workflows using Claude, Codex, Cursor, Midjourney, Flora, Variant, Rive, Remotion and Python.",
+        "Built Rive motion and data-visualisation components; published open-source tokens, theming tools and UI libraries."
+      ]
+    },
+    {
+      "role": "Principal / Lead Product Designer (contract)",
+      "organization": "Fintech & DeFi products (Curve, Superform, Dopex, Silent Protocol, Makina)",
+      "dates": "2019–2026",
+      "highlights": [
+        "Owned front-end design and architecture for Superform V1 ($200M+ deposits); led design engagements across Curve, Dopex, Silent Protocol and Makina.",
+        "Delivered product design systems, motion and visualisation in Rive and WebGL; contributed to ERC-4626 documentation resources.",
+        "Generated 260,000+ NFT assets and deployed them to IPFS for XTK Token Terminal."
+      ]
+    },
+    {
+      "role": "Design Director",
+      "organization": "IRI Worldwide / Aimia",
+      "dates": "2014–2022",
+      "highlights": [
+        "Directed a greenfield enterprise analytics platform for major CPG clients, with a £25M+ total development budget.",
+        "Built and led multidisciplinary design and engineering teams; 40+ direct reports across successive multidisciplinary teams over approximately 36 months.",
+        "Developed AI/ML insight dashboards and scaled the design system and UI library."
+      ]
+    },
+    {
+      "role": "Design Director",
+      "organization": "Agency roles (Clixo, Docomo Digital, Amplify, Bake)",
+      "dates": "2003–2014",
+      "highlights": [
+        "Directed design and campaign work for BBC, Bank of England, Nintendo, Sony, Honda, Heinz, McDonald’s, Motorola and Vodafone.",
+        "Created Motorola’s international MotoRokrStar contest; delivered Metro (#1) and British Military Fitness (#3) App Store releases, circa 2010."
+      ]
+    }
+  ],
+  "skills": [
+    "AI art direction",
+    "Computational art-direction systems",
+    "Agentic pipelines (Claude, Codex, Cursor, Cline)",
+    "Generative imagery (Midjourney, Flora, Variant)",
+    "Motion (Rive, Remotion, WebGL)",
+    "Design systems & tokens",
+    "Frontend (React, Next.js, Tailwind, Radix, shadcn/ui)",
+    "Python automation",
+    "Brand & campaign design",
+    "Data visualization",
+    "Design leadership"
+  ],
+  "claim_notes": {
+    "metrics": "Product and programme scale, not causal attribution to design. IRI figure is total greenfield build budget; direct reports accumulated over approximately 36 months.",
+    "generationux": "Counts are user-reported corpus and vocabulary sizes. Not a claim of pixel-identical model output or 6,000 conventional component libraries.",
+    "app_store": "Approximate 2010 rankings; category and market unconfirmed.",
+    "curve": "Historical TVL omitted: period unverified.",
+    "erc4626": "Documentation contribution only."
+  }
+}

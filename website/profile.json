@@ -1,0 +1,18 @@
+{
+  "name": "Dominic Reeves",
+  "title": "Principal Product Designer & Creative Technologist",
+  "location": "London, UK",
+  "remote": "GMT \u00b15",
+  "email": "https://dominicreeves.com/contact.html",
+  "url": "https://dominicreeves.com",
+  "sameAs": [
+    "https://github.com/GenerationUX",
+    "https://linkedin.com/in/dominicreeves"
+  ],
+  "resume": [
+    "resume-product.json",
+    "resume-creative.json"
+  ],
+  "availability": "Open to contract and permanent opportunities",
+  "projects": "projects.json"
+}

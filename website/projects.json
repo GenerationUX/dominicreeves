@@ -1,0 +1,246 @@
+[
+  {
+    "slug": "iri",
+    "collection": "Information",
+    "name": "IRI / Aimia",
+    "subject": "Enterprise intelligence",
+    "status": "Professional engagement \u00b7 2014\u20132022",
+    "role": "Design Director",
+    "contribution": "Directed design of a greenfield enterprise analytics platform for major CPG clients. Developed insight dashboards and scaled a design system and UI library.",
+    "evidence_notes": "\u00a325M+ total greenfield build budget; 40+ direct reports across successive multidisciplinary teams over approximately 36 months.",
+    "url": "https://dominicreeves.com/work/iri/",
+    "images": [
+      "assets/dataviz-01-1440.webp",
+      "assets/dataviz-07-1440.webp",
+      "assets/dataviz-15-1440.webp",
+      "assets/dataviz-29-1440.webp"
+    ]
+  },
+  {
+    "slug": "superform",
+    "collection": "Infrastructure",
+    "name": "Superform V1",
+    "subject": "Cross-chain yield",
+    "status": "Professional engagement \u00b7 2022\u20132024",
+    "role": "Principal Product Designer",
+    "contribution": "Owned front-end design and architecture for the cross-chain yield dApp, including vault creation, deposits and yield tracking. Contributed to ERC-4626 documentation and design resources.",
+    "evidence_notes": "$200M+ deposits in V1, a measure of product scale rather than causal design attribution.",
+    "url": "https://dominicreeves.com/work/superform/",
+    "images": [
+      "assets/portfolio-superform-1440.webp"
+    ]
+  },
+  {
+    "slug": "curve",
+    "collection": "Infrastructure",
+    "name": "Curve",
+    "subject": "Liquidity infrastructure",
+    "status": "Professional engagement \u00b7 2019\u20132020",
+    "role": "Lead Product Designer",
+    "contribution": "Simplified pool creation and smart-contract workflows, and refined data layouts and navigation for trading.",
+    "evidence_notes": "Archived project presentation; no attributable TVL or conversion metric claimed.",
+    "url": "https://dominicreeves.com/work/curve/",
+    "images": [
+      "assets/portfolio-curve-1440.webp"
+    ]
+  },
+  {
+    "slug": "dopex",
+    "collection": "Infrastructure",
+    "name": "Dopex",
+    "subject": "Structured products",
+    "status": "Professional engagement \u00b7 2022",
+    "role": "Lead Product Designer",
+    "contribution": "Designed options-chain and structured-product dApps, including trading, yield, liquidity provision and payoff visualisation.",
+    "evidence_notes": "Original project presentation followed by independent visual reinterpretations.",
+    "url": "https://dominicreeves.com/work/dopex/",
+    "images": [
+      "assets/portfolio-dopex-1440.webp",
+      "assets/dopex-restyle-1-1440.webp",
+      "assets/dopex-restyle-3-1440.webp"
+    ]
+  },
+  {
+    "slug": "silent",
+    "collection": "Infrastructure",
+    "name": "Silent Protocol",
+    "subject": "Privacy infrastructure",
+    "status": "Professional engagement \u00b7 2024\u20132025",
+    "role": "Principal Product Designer",
+    "contribution": "Led UX/UI across DEX, SDK and wallet concepts. Developed Rive components, WebGL shader prototypes and a product design system.",
+    "evidence_notes": "Archived presentation; specific deployment status of illustrated concepts is not asserted.",
+    "url": "https://dominicreeves.com/work/silent/",
+    "images": [
+      "assets/portfolio-stripchain-1440.webp"
+    ]
+  },
+  {
+    "slug": "makina",
+    "collection": "Infrastructure",
+    "name": "Makina",
+    "subject": "DeFi product systems",
+    "status": "Professional engagement \u00b7 2025\u20132026",
+    "role": "Principal Product Designer",
+    "contribution": "Designed brand and product direction from v1.1 onward, delivering Figma libraries, Tailwind style systems and asset production workflows.",
+    "evidence_notes": "Archived project presentation.",
+    "url": "https://dominicreeves.com/work/makina/",
+    "images": [
+      "assets/portfolio-makina-1440.webp"
+    ]
+  },
+  {
+    "slug": "xtk",
+    "collection": "Infrastructure",
+    "name": "XTK Token Terminal",
+    "subject": "Generative assets & analytics",
+    "status": "Professional engagement \u00b7 2023",
+    "role": "Lead Product Designer",
+    "contribution": "Designed analytics and community-engagement workflows. Generated 260,000+ NFT assets and deployed them to IPFS.",
+    "evidence_notes": "Asset count is not a claim of onchain minting.",
+    "url": "https://dominicreeves.com/work/xtk/",
+    "images": [
+      "assets/portfolio-xtk-1440.webp"
+    ]
+  },
+  {
+    "slug": "ledgercore",
+    "collection": "Laboratory",
+    "name": "Ledgercore",
+    "subject": "Onchain memory",
+    "status": "Independent concept \u00b7 simulated data",
+    "role": "Product concept & art direction",
+    "contribution": "Long-term DeFi users accumulate financial history that is difficult to audit: dormant balances, persistent permissions, residual exposure and obligations. Ledgercore frames transaction history as archaeological strata, with recoverable capital as a distinct concern.",
+    "evidence_notes": "Concept only. Values and addresses are illustrative; no deployed scanner or recovery capability is claimed.",
+    "url": "https://dominicreeves.com/work/ledgercore/",
+    "images": [
+      "assets/ledgercore-4-1440.webp",
+      "assets/ledgercore-3-1440.webp"
+    ]
+  },
+  {
+    "slug": "meridian",
+    "collection": "Laboratory",
+    "name": "Meridian",
+    "subject": "Perpetuals trading",
+    "status": "Independent concept \u00b7 simulated data",
+    "role": "Product concept & art direction",
+    "contribution": "Explores the spatial relationship between price, liquidation clusters, funding, order depth, margin and position management.",
+    "evidence_notes": "Independent interface exploration, not an operational trading terminal.",
+    "url": "https://dominicreeves.com/work/meridian/",
+    "images": [
+      "assets/meridian-2-1440.webp",
+      "assets/meridian-4-1440.webp"
+    ]
+  },
+  {
+    "slug": "kind",
+    "collection": "Laboratory",
+    "name": "Kind",
+    "subject": "Two financial surfaces",
+    "status": "Independent presentation studies",
+    "role": "Product art direction",
+    "contribution": "A coherent visual language across market discovery, trading, balances, transfers and swap states.",
+    "evidence_notes": "Concept presentations; implementation status unverified.",
+    "url": "https://dominicreeves.com/work/kind/",
+    "images": [
+      "assets/wallet-1-1440.webp",
+      "assets/wallet-2-1440.webp"
+    ]
+  },
+  {
+    "slug": "world-computer",
+    "collection": "Laboratory",
+    "name": "Ethereum: The World Computer",
+    "subject": "Interfaces for cryptographic primitives",
+    "status": "Independent editorial series",
+    "role": "Concept & art direction",
+    "contribution": "An exploration of how abstract Ethereum primitives could acquire a tangible, human-facing expression. The series translates protocol concepts into speculative interaction artefacts.",
+    "evidence_notes": "Editorial studies, not production hardware.",
+    "url": "https://dominicreeves.com/work/world-computer/",
+    "images": [
+      "assets/post-001-1440.webp",
+      "assets/post-002-1440.webp",
+      "assets/post-004-1440.webp",
+      "assets/post-006-1440.webp",
+      "assets/post-010-1440.webp"
+    ]
+  },
+  {
+    "slug": "generationux",
+    "collection": "Systems",
+    "name": "GenerationUX",
+    "subject": "An atlas of visual culture",
+    "status": "Independent practice \u00b7 2024\u2013present",
+    "role": "Founder & Creative Technologist",
+    "contribution": "A computational art-direction engine with 6,000+ detailed visual-language specifications and an extensible vocabulary of 7,000+ terms. From firmware bootlogs to Y2K, the corpus describes composition, optics, light transport, materials, typography, atmosphere and more.",
+    "evidence_notes": "User-reported corpus counts; not a claim of pixel-identical model output. The website palette switch is an illustrative CSS demonstration, not a live connection to the corpus.",
+    "url": "https://dominicreeves.com/work/generationux/",
+    "images": [
+      "assets/hxzcyf8xcaa1sum-1440.webp",
+      "assets/hxzcyf5wwaaw3sg-1440.webp",
+      "assets/dataviz-restyle-7-1440.webp"
+    ]
+  },
+  {
+    "slug": "reimagined",
+    "collection": "Systems",
+    "name": "Interfaces reimagined",
+    "subject": "Architecture and expression",
+    "status": "Independent visual studies",
+    "role": "Art direction",
+    "contribution": "Revisits original enterprise analytical interfaces through alternative visual languages. A distinction between the underlying product architecture and the visual treatment of that architecture.",
+    "evidence_notes": "These studies are not validated UX improvements.",
+    "url": "https://dominicreeves.com/work/reimagined/",
+    "images": [
+      "assets/dataviz-01-1440.webp",
+      "assets/dataviz-restyle-1-1440.webp",
+      "assets/dataviz-14-1440.webp",
+      "assets/dataviz-restyle-7-1440.webp"
+    ]
+  },
+  {
+    "slug": "sku",
+    "collection": "Expression",
+    "name": "One SKU, many worlds",
+    "subject": "Systematic product art direction",
+    "status": "Independent creative studies",
+    "role": "Creative direction",
+    "contribution": "Contrasting compositions and environments for a consistent product identity. Selected TWICE and Plume studies show different lighting, materials and optical treatments.",
+    "evidence_notes": "Speculative work; no measured consistency or commercial performance benchmark claimed.",
+    "url": "https://dominicreeves.com/work/sku/",
+    "images": [
+      "assets/hww9gdixwaerpci-1440.webp",
+      "assets/hww9gdkwuaagn6s-1440.webp",
+      "assets/hww9gdrwmaayi1-1440.webp",
+      "assets/hww9gfex0aaf2s8-1440.webp",
+      "assets/hwbcbxuxoaagmzr-1440.webp",
+      "assets/hwbcbxvwmaalrlk-1440.webp",
+      "assets/hwbcbxvwsaalltw-1440.webp",
+      "assets/hwbcbxyxwaatago-1440.webp"
+    ]
+  },
+  {
+    "slug": "campaign",
+    "collection": "Expression",
+    "name": "Campaign studies",
+    "subject": "Creative production",
+    "status": "Independent speculative work",
+    "role": "Art direction",
+    "contribution": "Creative explorations across advertising formats and product launch imagery.",
+    "evidence_notes": "Selected concept assets, not commissioned campaign results.",
+    "url": "https://dominicreeves.com/work/campaign/",
+    "images": [
+      "assets/1-1-1440.webp",
+      "assets/1-2-1440.webp",
+      "assets/1-3-1440.webp",
+      "assets/1-1440.webp",
+      "assets/2-1440.webp",
+      "assets/3-1440.webp",
+      "assets/4-1440.webp",
+      "assets/5-1440.webp",
+      "assets/6-1440.webp",
+      "assets/7-1440.webp",
+      "assets/8-1440.webp"
+    ]
+  }
+]

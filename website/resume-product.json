@@ -1,0 +1,144 @@
+{
+  "variant": "web3",
+  "person": {
+    "name": "Dominic Reeves",
+    "location": "London, UK",
+    "availability": "Remote (GMT ±5)",
+    "title": "Principal Product Designer — DeFi & AI-Native Products",
+    "links": {
+      "email": "https://dominicreeves.com/contact.html",
+      "website": "https://dominicreeves.com",
+      "linkedin": "https://linkedin.com/in/dominicreeves",
+      "github": "https://github.com/GenerationUX"
+    }
+  },
+  "profile": {
+    "summary": "Principal product designer and design engineer specialising in financial infrastructure and enterprise intelligence. Owned the front-end design and architecture of Superform V1, and led product design across Curve, Dopex, Silent Protocol and Makina. Former design director of a £25M+ greenfield analytics build. Hands-on across React, Tailwind, Rive, data visualisation and design systems.",
+    "target_roles": [
+      "Principal Product Designer",
+      "Senior Product Designer (DeFi)",
+      "Founding Product Designer",
+      "Design Engineer"
+    ],
+    "regions": [
+      "UK",
+      "Europe",
+      "US"
+    ],
+    "remote": "GMT ±5 hours from London"
+  },
+  "key_achievements": [
+    "Owned front-end design and architecture for Superform V1, which attracted $200M+ in deposits.",
+    "Simplified Curve pool creation and smart-contract workflows.",
+    "Directed design on a £25M+ greenfield analytics build; led 40+ direct reports over approximately 36 months.",
+    "Generated 260,000+ NFT assets and deployed them to IPFS."
+  ],
+  "experience": [
+    {
+      "role": "Founder & Principal Product Designer",
+      "organization": "CF62 (GenerationUX) — own studio",
+      "dates": "2024–present",
+      "highlights": [
+        "Built GenerationUX, a computational art-direction engine with 6,000+ granular visual-language specifications and a growing vocabulary of 7,000+ terms.",
+        "Developed code-driven production workflows using Claude, Codex, Cursor, Midjourney, Flora, Variant, Rive, Remotion and Python.",
+        "Built Rive motion and data-visualisation components; published open-source tokens, theming tools and UI libraries."
+      ]
+    },
+    {
+      "role": "Principal Product Designer (contract)",
+      "organization": "Makina Finance",
+      "dates": "2025–2026",
+      "highlights": [
+        "Designed brand and product direction from v1.1 onward.",
+        "Delivered the product design system end to end: Figma libraries and plugins, AI-assisted asset libraries (Variant, Flora, Midjourney), Tailwind style systems, and Python automation."
+      ]
+    },
+    {
+      "role": "Principal Product Designer (contract)",
+      "organization": "StripChain / Silent Protocol",
+      "dates": "2024–2025",
+      "highlights": [
+        "Led UX/UI for DEX, SDK and wallet design in a stealth zk/privacy protocol.",
+        "Created Rive components and WebGL shader prototypes for token interactions and data visualization.",
+        "Shipped an end-to-end design system used across protocol apps and marketing."
+      ]
+    },
+    {
+      "role": "Principal Product Designer",
+      "organization": "Superform.xyz",
+      "dates": "2022–2024",
+      "highlights": [
+        "Owned front-end product architecture and UX for Superform V1, which attracted $200M+ in deposits.",
+        "Designed vault creation, deposits and yield tracking for the cross-chain yield dApp.",
+        "Contributed to documentation and design resources for ERC-4626 (erc4626.info)."
+      ]
+    },
+    {
+      "role": "Lead Product Designer (contract)",
+      "organization": "XTK Token Terminal",
+      "dates": "2023",
+      "highlights": [
+        "Generated 260,000+ NFT assets and deployed them to IPFS.",
+        "Designed token-terminal analytics and community-engagement workflows."
+      ]
+    },
+    {
+      "role": "Lead Product Designer (contract)",
+      "organization": "Dopex",
+      "dates": "2022",
+      "highlights": [
+        "Designed options-chain and structured-product dApps, including trading and yield workflows.",
+        "Refined liquidity provision, vault deposits and payoff visualisation."
+      ]
+    },
+    {
+      "role": "Lead Product Designer (contract)",
+      "organization": "Curve",
+      "dates": "2019–2020",
+      "highlights": [
+        "Simplified pool-creation UX and smart-contract workflows for the Ethereum liquidity protocol.",
+        "Refined data layouts and navigation for trading workflows."
+      ]
+    },
+    {
+      "role": "Design Director",
+      "organization": "IRI Worldwide / Aimia",
+      "dates": "2014–2022",
+      "highlights": [
+        "Directed a greenfield enterprise analytics platform for major CPG clients, with a £25M+ total development budget.",
+        "Built and led multidisciplinary design and engineering teams; 40+ direct reports across successive multidisciplinary teams over approximately 36 months.",
+        "Developed AI/ML insight dashboards and scaled the design system and UI library."
+      ]
+    },
+    {
+      "role": "Design Director",
+      "organization": "Agency roles (Clixo, Docomo Digital, Amplify, Bake)",
+      "dates": "2003–2014",
+      "highlights": [
+        "Directed design and campaign work for BBC, Bank of England, Nintendo, Sony, Honda, Heinz, McDonald’s, Motorola and Vodafone.",
+        "Created Motorola’s international MotoRokrStar contest; delivered Metro (#1) and British Military Fitness (#3) App Store releases, circa 2010."
+      ]
+    }
+  ],
+  "skills": [
+    "Product strategy",
+    "UX architecture",
+    "Interaction design",
+    "Design systems & tokens",
+    "Component libraries",
+    "DeFi/crypto UX (DEX flows, wallet UX, vaults, ERC-4626)",
+    "Data visualization",
+    "Motion systems (Rive, WebGL)",
+    "Frontend implementation (React, Next.js, Tailwind, Radix, shadcn/ui)",
+    "AI-assisted design (Claude, Codex, Cursor, Midjourney, Remotion)",
+    "Python automation",
+    "Cross-functional leadership"
+  ],
+  "claim_notes": {
+    "metrics": "Product and programme scale, not causal attribution to design. IRI figure is total greenfield build budget; direct reports accumulated over approximately 36 months.",
+    "generationux": "Counts are user-reported corpus and vocabulary sizes. Not a claim of pixel-identical model output or 6,000 conventional component libraries.",
+    "app_store": "Approximate 2010 rankings; category and market unconfirmed.",
+    "curve": "Historical TVL omitted: period unverified.",
+    "erc4626": "Documentation contribution only."
+  }
+}
